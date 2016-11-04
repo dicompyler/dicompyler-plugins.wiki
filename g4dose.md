@@ -3,7 +3,7 @@
 Allow researchers performing medical simulations using GEANT4 or GAMOS to visualize dose images and DVH associated with DICOM phantom geometries.
 
 Example of dicomplyer's features using data generated from GAMOS(GEANT4):
-![http://derektishler.com/g4screen.jpg](http://derektishler.com/g4screen.jpg)
+![https://dl.dropboxusercontent.com/u/46283113/g4doseplugin.png](https://dl.dropboxusercontent.com/u/46283113/g4doseplugin.png)
 
 
 ## About ##
